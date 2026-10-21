@@ -1,36 +1,97 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Seraphim Studio
 
-## Getting Started
+> **Ideas become worlds.**  
+> *Small beginnings. Worlds yet to be built.*
 
-First, run the development server:
+[![Website](https://img.shields.io/badge/Website-seraphimstudio.in-f55fff?style=flat-square)](https://seraphimstudio.in/)
+[![GitHub](https://img.shields.io/badge/GitHub-rajeshmohanty007--ui-314ee2?style=flat-square)](https://github.com/rajeshmohanty007-ui)
+[![Itch.io](https://img.shields.io/badge/Itch.io-seraphimstudio-fa5c5c?style=flat-square)](https://seraphimstudio.itch.io/)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🌌 About the Studio
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+**Seraphim Studio** is an independent creative space for building games, exploring ideas, and bringing imaginative experiences to life.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+A small creative space for making things that matter. From game mechanics and interactive worlds to experiments in code and design, Seraphim Studio is where ideas take their first steps toward becoming something real.
 
-## Learn More
+Game development stands as the primary focus, complemented by deliberate web development and technical experiments that strengthen each project's foundation.
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🕹️ Creative Tracks & In Development
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### `01` — Games & Worlds
+*Status: `IN DEVELOPMENT`*  
+Original game concepts, atmospheric mechanics, pixel-art worlds, and interactive experiences. Focused on retro-inspired gameplay fused with contemporary storytelling and procedural systems.
 
-## Deploy on Vercel
+### `02` — Creative Assets
+*Status: `EXPLORING`*  
+Visual resources, pixel-art sprites, color palettes, and modular tools crafted for fellow indie game creators and worldbuilders.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### `03` — Technical Experiments
+*Status: `ONGOING`*  
+Prototypes, creative code, shader explorations, procedural terrain experiments, and modern web applications.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+## 🎨 Visual Identity
+
+- **Primary Accent:** `#f55fff` (Neon Magenta / Electric Violet)
+- **Secondary Accent:** `#314ee2` (Cobalt / Deep Electric Blue)
+- **Backgrounds:** Deep near-black with responsive atmospheric art for landscape and portrait viewports
+- **Typography:** Retro pixel display font ([Silkscreen](https://fonts.google.com/specimen/Silkscreen)) paired with [Geist Sans](https://vercel.com/font) and [Geist Mono](https://vercel.com/font)
+
+---
+
+## 🌐 Official Channels
+
+- **Official Online Home:** [seraphimstudio.in](https://seraphimstudio.in/)
+- **GitHub Profile:** [github.com/rajeshmohanty007-ui](https://github.com/rajeshmohanty007-ui)
+- **Itch.io Hub:** [seraphimstudio.itch.io](https://seraphimstudio.itch.io/)
+- **Direct Contact:** [razeshmohanty007@gmail.com](mailto:razeshmohanty007@gmail.com)
+
+---
+
+## 🛠️ Tech Stack & Development
+
+This introductory web presence is built with:
+- **Framework:** [Next.js 16](https://nextjs.org/) (App Router, Turbopack)
+- **Library:** [React 19](https://react.dev/)
+- **Styling:** [Tailwind CSS v4](https://tailwindcss.com/)
+- **Language:** [TypeScript](https://www.typescriptlang.org/)
+
+### Local Development
+
+1. **Install dependencies:**
+   ```bash
+   npm install
+   ```
+
+2. **Start the development server:**
+   ```bash
+   npm run dev
+   ```
+
+3. **Check linting and types:**
+   ```bash
+   npm run lint
+   npx tsc --noEmit
+   ```
+
+4. **Build for production:**
+   ```bash
+   npm run build
+   ```
+
+5. **Run production server:**
+   ```bash
+   npm run start
+   ```
+
+---
+
+## 📜 Copyright
+
+© 2026 Seraphim Studio. All rights reserved.  
+*Learning to create. Creating to learn.*
