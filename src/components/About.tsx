@@ -27,10 +27,11 @@ export function About() {
             </blockquote>
 
             <p className="mt-6 text-sm leading-relaxed text-[#cbd5e1] sm:text-base">
-              Seraphim Studio represents an independent dedication to worldbuilding,
-              procedural mechanics, and interactive storytelling. Game development
-              stands as the primary focus, complemented by deliberate web development
-              and technical experiments that strengthen each project&apos;s foundation.
+              Seraphim Studio is an independent solo studio focused on tight game
+              mechanics, atmospheric pixel art, and interactive worlds. With two
+              playable browser games released on itch.io &mdash; Below the Blue
+              and Break Out &mdash; game development stands as the core craft,
+              supported by web tools and technical experiments behind each release.
             </p>
           </div>
 
@@ -67,8 +68,8 @@ export function About() {
                 </li>
               </ul>
 
-              <div className="mt-5 border-t border-[#1e2230] pt-4 font-mono text-[11px] text-[#64748b]">
-                FOCUS: INDIE CRAFT // NO THIRD-PARTY CONSTRAINTS
+              <div className="mt-5 border-t border-[#1e2230] pt-4 font-mono text-[11px] text-[#94a3b8]">
+                FOCUS: SOLO INDIE CRAFT // BUILT FOR THE BROWSER
               </div>
             </div>
           </div>

@@ -55,11 +55,20 @@ export function Contact() {
               Connect with Seraphim Studio
             </h3>
             <p className="mt-3 text-sm leading-relaxed text-[#cbd5e1]">
-              Reach out regarding game development ideas, collaborative experiments,
-              or technical inquiries. You can follow active code repositories on GitHub
-              and upcoming playable prototypes on itch.io.
+              Feedback on a game, jam collaborations, and technical questions are
+              always welcome. Follow active code repositories on GitHub and play
+              released browser games on itch.io.
             </p>
-            <div className="mt-6 flex items-center gap-2 font-mono text-xs text-[#64748b]">
+            <div className="mt-5">
+              <a
+                href="mailto:razeshmohanty007@gmail.com?subject=Game%20Feedback%20%E2%80%94%20Seraphim%20Studio"
+                className="inline-flex items-center gap-2 border border-[#f55fff]/70 bg-[#f55fff]/15 px-3.5 py-2 font-mono text-xs text-[#f4f4f5] transition-all hover:bg-[#f55fff]/30 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#f55fff]"
+              >
+                <MailIcon className="h-3.5 w-3.5 text-[#f55fff]" />
+                <span>Send feedback on a game</span>
+              </a>
+            </div>
+            <div className="mt-5 flex items-center gap-2 font-mono text-xs text-[#94a3b8]">
               <span className="h-2 w-2 rounded-none bg-[#314ee2]" aria-hidden="true" />
               <span>RESPONSIVE TO DIRECT INQUIRIES</span>
             </div>

@@ -2,6 +2,8 @@ import React from "react";
 import Image from "next/image";
 import { GitHubIcon, ItchIcon } from "./PixelArt";
 
+import { STUDIO_SECONDARY_TAGLINE, STUDIO_TAGLINE } from "@/data/games";
+
 export function Footer() {
   const currentYear = 2026;
 
@@ -25,8 +27,11 @@ export function Footer() {
                 SERAPHIM STUDIO
               </span>
             </div>
-            <p className="font-mono text-xs text-[#64748b]">
-              Learning to create. Creating to learn.
+            <p className="font-mono text-xs text-[#cbd5e1]">
+              {STUDIO_TAGLINE}
+            </p>
+            <p className="font-mono text-[11px] text-[#94a3b8]">
+              {STUDIO_SECONDARY_TAGLINE}
             </p>
           </div>
 
@@ -60,7 +65,7 @@ export function Footer() {
 
             <a
               href="#top"
-              className="font-mono text-xs text-[#64748b] transition-colors hover:text-[#f4f4f5] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#f55fff]"
+              className="font-mono text-xs text-[#94a3b8] transition-colors hover:text-[#f4f4f5] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#f55fff]"
             >
               Back to Top ↑
             </a>
@@ -68,7 +73,7 @@ export function Footer() {
         </div>
 
         {/* Copyright & Technical Subtext */}
-        <div className="mt-8 border-t border-[#1e2230] pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 font-mono text-[11px] text-[#64748b]">
+        <div className="mt-8 border-t border-[#1e2230] pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 font-mono text-[11px] text-[#94a3b8]">
           <div>
             &copy; {currentYear} Seraphim Studio. All rights reserved.
           </div>

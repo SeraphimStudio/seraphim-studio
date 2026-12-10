@@ -30,33 +30,27 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://seraphimstudio.in"),
-  title: "Seraphim Studio",
-  description:
-    "Seraphim Studio is an independent creative space for game development, original ideas, creative assets, and technical experiments.",
-  icons: {
-    icon: [
-      { url: "/SERAPHIM.png" },
-      { url: "/SERAPHIM.png", sizes: "32x32" },
-      { url: "/SERAPHIM.png", sizes: "192x192" },
-    ],
-    shortcut: "/SERAPHIM.png",
-    apple: "/SERAPHIM.png",
+  title: {
+    default: "Seraphim Studio — From nothing, to Something.",
+    template: "%s | Seraphim Studio",
   },
+  description:
+    "Seraphim Studio is an independent game studio making small browser games. Play Below the Blue and Break Out free on itch.io.",
   alternates: {
     canonical: "https://seraphimstudio.in/",
   },
   openGraph: {
-    title: "Seraphim Studio",
+    title: "Seraphim Studio — From nothing, to Something.",
     description:
-      "Seraphim Studio is an independent creative space for game development, original ideas, creative assets, and technical experiments.",
+      "Seraphim Studio is an independent game studio making small browser games. Play Below the Blue and Break Out free on itch.io.",
     url: "https://seraphimstudio.in/",
     siteName: "Seraphim Studio",
     images: [
       {
-        url: "/SERAPHIM.png",
-        width: 512,
-        height: 512,
-        alt: "Seraphim Studio Logo",
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Seraphim Studio — From nothing, to Something. Independent browser games on itch.io.",
       },
     ],
     locale: "en_US",
@@ -64,10 +58,15 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Seraphim Studio — Ideas Become Worlds",
+    title: "Seraphim Studio — From nothing, to Something.",
     description:
-      "Seraphim Studio is an independent creative space for game development, original ideas, creative assets, and technical experiments.",
-    images: ["/SERAPHIM.png"],
+      "Seraphim Studio is an independent game studio making small browser games. Play Below the Blue and Break Out free on itch.io.",
+    images: [
+      {
+        url: "/og-image.png",
+        alt: "Seraphim Studio — From nothing, to Something. Independent browser games on itch.io.",
+      },
+    ],
   },
   robots: {
     index: true,

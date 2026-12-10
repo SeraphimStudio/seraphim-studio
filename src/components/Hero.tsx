@@ -19,8 +19,8 @@ export function Hero() {
             From nothing, to Something.
           </h1>
           <p className="mt-4 text-base leading-relaxed text-[#cbd5e1] sm:text-lg sm:leading-8">
-            Seraphim Studio is an independent creative space for building games,
-            exploring ideas, and bringing imaginative experiences to life.
+            Independent game studio making small, tense browser games in Phaser 3.
+            Play them free on itch.io.
           </p>
           <p className="mt-2 text-sm font-mono text-[#94a3b8]">
             Small beginnings. Worlds yet to be built.
@@ -29,10 +29,10 @@ export function Hero() {
           {/* Action Links */}
           <div className="mt-7 flex flex-wrap items-center gap-3">
             <a
-              href="#in-development"
+              href="#games"
               className="inline-flex items-center gap-2 border border-[#f55fff] bg-[#f55fff]/15 px-4 py-2.5 font-pixel text-xs text-[#f4f4f5] transition-all hover:bg-[#f55fff]/30 hover:shadow-[0_0_15px_rgba(245,95,255,0.3)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#f55fff]"
             >
-              <span>Explore In Development</span>
+              <span>Play Our Games</span>
               <span aria-hidden="true">↓</span>
             </a>
 
