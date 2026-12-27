@@ -1,85 +1,72 @@
 import React from "react";
 import Image from "next/image";
-import { GitHubIcon, ItchIcon } from "./PixelArt";
-
-import { STUDIO_SECONDARY_TAGLINE, STUDIO_TAGLINE } from "@/data/games";
+import { GitHubIcon, ItchIcon } from "./Icons";
+import { STUDIO_TAGLINE } from "@/data/games";
 
 export function Footer() {
   const currentYear = 2026;
 
   return (
-    <footer className="w-full bg-[#08090f]/95 border-t border-[#1e2230] py-12 text-[#94a3b8]">
+    <footer className="w-full bg-transparent py-12 text-text-muted">
       <div className="mx-auto max-w-7xl px-4 sm:px-6">
-        <div className="flex flex-col items-start justify-between gap-6 sm:flex-row sm:items-center">
+        <div className="flex flex-col items-center justify-between gap-6 text-center sm:flex-row sm:text-left">
           {/* Brand & Closing tagline */}
           <div className="space-y-1.5">
-            <div className="flex items-center gap-2.5">
-              <div className="relative flex h-6 w-6 items-center justify-center overflow-hidden rounded bg-[#10121a] p-0.5 border border-[#1e2230]">
-                <Image
-                  src="/SERAPHIM.png"
-                  alt="Seraphim Studio Logo"
-                  width={20}
-                  height={20}
-                  className="h-full w-full object-contain pixel-art"
-                />
-              </div>
-              <span className="font-pixel text-xs tracking-wider text-[#f4f4f5]">
+            <div className="flex items-center justify-center gap-2.5 sm:justify-start">
+              <Image
+                src="/seraphim-emblem.png"
+                alt="Seraphim Studio Emblem"
+                width={28}
+                height={27}
+                loading="lazy"
+                className="h-6 w-auto object-contain"
+              />
+              <span className="font-heading text-xs font-semibold tracking-wider text-foreground">
                 SERAPHIM STUDIO
               </span>
             </div>
-            <p className="font-mono text-xs text-[#cbd5e1]">
-              {STUDIO_TAGLINE}
-            </p>
-            <p className="font-mono text-[11px] text-[#94a3b8]">
-              {STUDIO_SECONDARY_TAGLINE}
-            </p>
+            <p className="text-sm text-text-muted">{STUDIO_TAGLINE}</p>
           </div>
 
           {/* Social / External Links */}
-          <div className="flex items-center gap-4">
+          <div className="flex items-center gap-5">
             <a
               href="https://github.com/rajeshmohanty007-ui"
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center gap-1.5 font-mono text-xs text-[#94a3b8] transition-colors hover:text-[#f55fff] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#f55fff]"
+              className="flex min-h-[44px] items-center gap-1.5 text-sm text-text-muted transition-colors hover:text-magenta focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-magenta"
               aria-label="GitHub Profile"
             >
-              <GitHubIcon className="w-3.5 h-3.5" />
+              <GitHubIcon className="h-3.5 w-3.5" />
               <span>GitHub</span>
             </a>
-
-            <span className="text-[#1e2230]" aria-hidden="true">|</span>
 
             <a
               href="https://seraphimstudio.itch.io/"
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center gap-1.5 font-mono text-xs text-[#94a3b8] transition-colors hover:text-[#f55fff] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#f55fff]"
+              className="flex min-h-[44px] items-center gap-1.5 text-sm text-text-muted transition-colors hover:text-magenta focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-magenta"
               aria-label="Itch.io Hub"
             >
-              <ItchIcon className="w-3.5 h-3.5" />
+              <ItchIcon className="h-3.5 w-3.5" />
               <span>Itch.io</span>
             </a>
 
-            <span className="text-[#1e2230]" aria-hidden="true">|</span>
-
             <a
               href="#top"
-              className="font-mono text-xs text-[#94a3b8] transition-colors hover:text-[#f4f4f5] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#f55fff]"
+              className="flex min-h-[44px] items-center text-sm text-text-muted transition-colors hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-magenta"
             >
               Back to Top ↑
             </a>
           </div>
         </div>
 
-        {/* Copyright & Technical Subtext */}
-        <div className="mt-8 border-t border-[#1e2230] pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 font-mono text-[11px] text-[#94a3b8]">
+        {/* Copyright */}
+        <div className="mt-8 flex flex-col items-center justify-between gap-2 text-xs text-text-subtle sm:flex-row">
           <div>
             &copy; {currentYear} Seraphim Studio. All rights reserved.
           </div>
-          <div>
-            Built with ambition and passion. // By Rajesh Mohanty.
-          </div>
+          <div>By Rajesh Mohanty.</div>
         </div>
       </div>
     </footer>

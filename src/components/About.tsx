@@ -1,79 +1,46 @@
 import React from "react";
+import Image from "next/image";
 
 export function About() {
   return (
-    <section id="about" className="relative w-full border-b border-[#1e2230] py-16 sm:py-20">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6">
-        {/* Section Header */}
-        <div className="mb-8 flex items-center justify-between border-b border-[#1e2230] pb-3">
-          <div className="flex items-center gap-2">
-            <span className="font-pixel text-xs text-[#f55fff]">01 //</span>
-            <h2 className="font-pixel text-xs uppercase tracking-wider text-[#f4f4f5] sm:text-sm">
-              About the Studio
-            </h2>
-          </div>
-          <span className="font-mono text-xs text-[#64748b]">ORIGIN &amp; FOCUS</span>
-        </div>
+    <section
+      id="about"
+      className="relative w-full overflow-x-clip py-16 sm:py-24"
+    >
+      {/* Large Faint Emblem & Mist Backdrop */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 flex items-center justify-center overflow-hidden"
+      >
+        <div
+          className="absolute h-[420px] w-[420px] rounded-full blur-3xl sm:h-[540px] sm:w-[540px]"
+          style={{
+            background:
+              "radial-gradient(circle, rgba(153, 85, 240, 0.16) 0%, rgba(48, 80, 232, 0.08) 50%, transparent 72%)",
+          }}
+        />
+        <Image
+          src="/seraphim-emblem.png"
+          alt=""
+          width={750}
+          height={714}
+          loading="lazy"
+          sizes="(max-width: 640px) 280px, 440px"
+          className="relative h-auto w-[280px] select-none object-contain opacity-[0.08] sm:w-[440px]"
+        />
+      </div>
 
-        {/* Content Layout */}
-        <div className="grid grid-cols-1 gap-10 md:grid-cols-12 md:gap-8">
-          {/* Main Statement */}
-          <div className="md:col-span-7">
-            <blockquote className="border-l-2 border-[#f55fff] bg-[#10121a]/60 backdrop-blur-sm p-4 text-base font-normal leading-relaxed text-[#f4f4f5] sm:text-lg sm:leading-8">
-              &ldquo;A small creative space for making things that matter to me. From
-              game mechanics and interactive worlds to experiments in code and
-              design, Seraphim Studio is where ideas take their first steps
-              toward becoming something real.&rdquo;
-            </blockquote>
+      <div className="relative z-10 mx-auto max-w-3xl px-4 text-center sm:px-6">
+        <h2 className="font-heading text-2xl font-semibold tracking-wide text-foreground sm:text-3xl">
+          About the Studio
+        </h2>
 
-            <p className="mt-6 text-sm leading-relaxed text-[#cbd5e1] sm:text-base">
-              Seraphim Studio is an independent solo studio focused on tight game
-              mechanics, atmospheric pixel art, and interactive worlds. With two
-              playable browser games released on itch.io &mdash; Below the Blue
-              and Break Out &mdash; game development stands as the core craft,
-              supported by web tools and technical experiments behind each release.
-            </p>
-          </div>
-
-          {/* Core Pursuits & Focus Badges */}
-          <div className="md:col-span-5">
-            <div className="rounded border border-[#1e2230] bg-[#10121a]/85 backdrop-blur-md p-5">
-              <div className="mb-4 font-pixel text-xs uppercase tracking-wider text-[#f55fff]">
-                Studio Core Focus
-              </div>
-
-              <ul className="space-y-3 font-mono text-xs">
-                <li className="flex items-start gap-2.5">
-                  <span className="mt-1 h-1.5 w-1.5 bg-[#f55fff]" aria-hidden="true" />
-                  <div>
-                    <span className="text-[#f4f4f5] font-semibold">Game Development:</span>
-                    <p className="text-[#94a3b8]">Original mechanics, atmosphere, pixel art, and interactive worlds.</p>
-                  </div>
-                </li>
-
-                <li className="flex items-start gap-2.5">
-                  <span className="mt-1 h-1.5 w-1.5 bg-[#314ee2]" aria-hidden="true" />
-                  <div>
-                    <span className="text-[#f4f4f5] font-semibold">Creative Assets:</span>
-                    <p className="text-[#94a3b8]">Sprites, palettes, toolsets, and modular design components.</p>
-                  </div>
-                </li>
-
-                <li className="flex items-start gap-2.5">
-                  <span className="mt-1 h-1.5 w-1.5 bg-[#94a3b8]" aria-hidden="true" />
-                  <div>
-                    <span className="text-[#f4f4f5] font-semibold">Technical Experiments:</span>
-                    <p className="text-[#94a3b8]">Creative code, prototypes, shaders, and web technology.</p>
-                  </div>
-                </li>
-              </ul>
-
-              <div className="mt-5 border-t border-[#1e2230] pt-4 font-mono text-[11px] text-[#94a3b8]">
-                FOCUS: SOLO INDIE CRAFT // BUILT FOR THE BROWSER
-              </div>
-            </div>
-          </div>
-        </div>
+        <p className="mt-6 text-lg leading-relaxed text-text-muted sm:text-xl sm:leading-9">
+          Seraphim Studio is an indie studio from India. We aim to provide great
+          experience to players who love to explore worlds and their stories.
+          Our first official game, OrbBinder, is out now. The road ahead leads
+          to story-rich action RPGs.
+        </p>
       </div>
     </section>
   );

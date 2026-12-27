@@ -1,48 +1,45 @@
 import type { Metadata, Viewport } from "next";
-import { Geist, Geist_Mono, Silkscreen } from "next/font/google";
+import { Cinzel, Alegreya_Sans } from "next/font/google";
+import { STUDIO_TAGLINE } from "@/data/games";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const cinzel = Cinzel({
+  variable: "--font-cinzel",
   subsets: ["latin"],
   display: "swap",
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-  display: "swap",
-});
-
-const silkscreen = Silkscreen({
-  weight: ["400", "700"],
-  variable: "--font-pixel",
+const alegreyaSans = Alegreya_Sans({
+  weight: ["400", "500", "700"],
+  variable: "--font-alegreya-sans",
   subsets: ["latin"],
   display: "swap",
 });
 
 export const viewport: Viewport = {
-  themeColor: "#090a0f",
+  themeColor: "#04063A",
   colorScheme: "dark",
   width: "device-width",
   initialScale: 1,
 };
 
+const siteTitle = `Seraphim Studio — ${STUDIO_TAGLINE}`;
+const siteDescription =
+  "Seraphim Studio is an independent game studio making browser games. Play our latest release, OrbBinder, along with Below the Blue and Break Out free online.";
+
 export const metadata: Metadata = {
   metadataBase: new URL("https://seraphimstudio.in"),
   title: {
-    default: "Seraphim Studio — From nothing, to Something.",
+    default: siteTitle,
     template: "%s | Seraphim Studio",
   },
-  description:
-    "Seraphim Studio is an independent game studio making small browser games. Play Below the Blue and Break Out free on itch.io.",
+  description: siteDescription,
   alternates: {
     canonical: "https://seraphimstudio.in/",
   },
   openGraph: {
-    title: "Seraphim Studio — From nothing, to Something.",
-    description:
-      "Seraphim Studio is an independent game studio making small browser games. Play Below the Blue and Break Out free on itch.io.",
+    title: siteTitle,
+    description: siteDescription,
     url: "https://seraphimstudio.in/",
     siteName: "Seraphim Studio",
     images: [
@@ -50,7 +47,7 @@ export const metadata: Metadata = {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "Seraphim Studio — From nothing, to Something. Independent browser games on itch.io.",
+        alt: `${siteTitle} Independent browser games.`,
       },
     ],
     locale: "en_US",
@@ -58,13 +55,12 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Seraphim Studio — From nothing, to Something.",
-    description:
-      "Seraphim Studio is an independent game studio making small browser games. Play Below the Blue and Break Out free on itch.io.",
+    title: siteTitle,
+    description: siteDescription,
     images: [
       {
         url: "/og-image.png",
-        alt: "Seraphim Studio — From nothing, to Something. Independent browser games on itch.io.",
+        alt: `${siteTitle} Independent browser games.`,
       },
     ],
   },
@@ -82,9 +78,9 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} ${silkscreen.variable} h-full dark`}
+      className={`${cinzel.variable} ${alegreyaSans.variable} h-full dark`}
     >
-      <body className="min-h-full flex flex-col bg-[#090a0f] text-[#f4f4f5] antialiased selection:bg-[#f55fff]/30 selection:text-white">
+      <body className="min-h-full flex flex-col bg-background text-foreground antialiased selection:bg-magenta/30 selection:text-white">
         {children}
       </body>
     </html>

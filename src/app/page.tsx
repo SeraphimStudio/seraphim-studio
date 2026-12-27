@@ -1,12 +1,11 @@
-import { Background } from "@/components/Background";
 import { Header } from "@/components/Header";
 import { Hero } from "@/components/Hero";
-import { About } from "@/components/About";
 import { Games } from "@/components/Games";
-import { Newsletter } from "@/components/Newsletter";
-import { DomainOwnership } from "@/components/DomainOwnership";
+import { About } from "@/components/About";
 import { Contact } from "@/components/Contact";
 import { Footer } from "@/components/Footer";
+import { CrescentTransition } from "@/components/CrescentTransition";
+import { ScrollLighting } from "@/components/ScrollLighting";
 import {
   RELEASED_GAMES,
   STUDIO_GITHUB_URL,
@@ -53,7 +52,8 @@ export default function Home() {
   };
 
   return (
-    <div id="top" className="relative min-h-screen flex flex-col text-[#f4f4f5]">
+    <div id="top" className="relative flex min-h-screen flex-col bg-transparent text-foreground">
+      <ScrollLighting />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -61,20 +61,18 @@ export default function Home() {
         }}
       />
 
-      {/* Responsive Background Layer */}
-      <Background />
-
-      {/* Page Content Layers */}
-      <div className="relative z-10 flex flex-col flex-1">
+      <div className="relative z-10 flex flex-1 flex-col">
         <Header />
         <main className="flex-1">
           <Hero />
-          <About />
+          <CrescentTransition accent="violet" />
           <Games />
-          <Newsletter />
-          <DomainOwnership />
+          <CrescentTransition flip accent="magenta" />
+          <About />
+          <CrescentTransition accent="blue" />
           <Contact />
         </main>
+        <CrescentTransition flip accent="violet" />
         <Footer />
       </div>
     </div>

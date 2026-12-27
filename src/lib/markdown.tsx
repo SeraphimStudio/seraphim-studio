@@ -5,7 +5,7 @@ function renderInline(text: string): React.ReactNode[] {
   return tokens.map((token, index) => {
     if (token.startsWith("**") && token.endsWith("**")) {
       return (
-        <strong key={index} className="font-semibold text-[#f4f4f5]">
+        <strong key={index} className="font-semibold text-foreground">
           {token.slice(2, -2)}
         </strong>
       );
@@ -14,7 +14,7 @@ function renderInline(text: string): React.ReactNode[] {
       return (
         <code
           key={index}
-          className="border border-[#1e2230] bg-[#0c0e17] px-1.5 py-0.5 font-mono text-xs text-[#38bdf8]"
+          className="border border-border bg-surface px-1.5 py-0.5 text-xs text-violet"
         >
           {token.slice(1, -1)}
         </code>
@@ -30,7 +30,7 @@ function renderInline(text: string): React.ReactNode[] {
           href={href}
           target={isExternal ? "_blank" : undefined}
           rel={isExternal ? "noopener noreferrer" : undefined}
-          className="text-[#f55fff] underline underline-offset-4 hover:text-[#f4f4f5]"
+          className="text-magenta underline underline-offset-4 hover:text-foreground"
         >
           {label}
         </a>
@@ -67,7 +67,7 @@ export function MarkdownContent({ source }: { source: string }) {
       blocks.push(
         <pre
           key={blocks.length}
-          className="overflow-x-auto border border-[#1e2230] bg-[#0c0e17] p-4 font-mono text-xs leading-relaxed text-[#cbd5e1]"
+          className="overflow-x-auto border border-border bg-surface p-4 text-xs leading-relaxed text-text-muted"
         >
           <code>{codeLines.join("\n")}</code>
         </pre>,
@@ -79,7 +79,7 @@ export function MarkdownContent({ source }: { source: string }) {
       blocks.push(
         <h2
           key={blocks.length}
-          className="mt-8 font-pixel text-sm uppercase tracking-wider text-[#f4f4f5] sm:text-base"
+          className="mt-8 font-heading text-base font-semibold uppercase tracking-wider text-foreground sm:text-lg"
         >
           {renderInline(line.slice(3))}
         </h2>,
@@ -92,7 +92,7 @@ export function MarkdownContent({ source }: { source: string }) {
       blocks.push(
         <h3
           key={blocks.length}
-          className="mt-6 font-pixel text-xs uppercase tracking-wider text-[#f55fff] sm:text-sm"
+          className="mt-6 font-heading text-sm font-semibold uppercase tracking-wider text-magenta sm:text-base"
         >
           {renderInline(line.slice(4))}
         </h3>,
@@ -108,7 +108,7 @@ export function MarkdownContent({ source }: { source: string }) {
         i += 1;
       }
       blocks.push(
-        <ul key={blocks.length} className="list-disc space-y-1.5 pl-5 text-sm text-[#cbd5e1]">
+        <ul key={blocks.length} className="list-disc space-y-1.5 pl-5 text-base text-text-muted">
           {items.map((item, idx) => (
             <li key={idx}>{renderInline(item)}</li>
           ))}
@@ -130,7 +130,7 @@ export function MarkdownContent({ source }: { source: string }) {
       i += 1;
     }
     blocks.push(
-      <p key={blocks.length} className="text-sm leading-relaxed text-[#cbd5e1] sm:text-base">
+      <p key={blocks.length} className="text-base leading-relaxed text-text-muted">
         {renderInline(paraLines.join(" "))}
       </p>,
     );

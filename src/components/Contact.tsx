@@ -1,11 +1,12 @@
 import React from "react";
-import { GitHubIcon, ItchIcon, MailIcon, ExternalArrow } from "./PixelArt";
+import { GitHubIcon, ItchIcon, MailIcon, ExternalArrow } from "./Icons";
 
 interface ContactLink {
   label: string;
   display: string;
   href: string;
   icon: React.ReactNode;
+  glow: string;
   isExternal?: boolean;
 }
 
@@ -14,96 +15,95 @@ const contactLinks: ContactLink[] = [
     label: "Direct Email",
     display: "razeshmohanty007@gmail.com",
     href: "mailto:razeshmohanty007@gmail.com",
-    icon: <MailIcon className="w-4 h-4 text-[#f55fff]" />,
+    icon: <MailIcon className="h-5 w-5 text-magenta" />,
+    glow: "rgba(240, 96, 255, 0.25)",
     isExternal: false,
   },
   {
     label: "GitHub Archive",
     display: "github.com/rajeshmohanty007-ui",
     href: "https://github.com/rajeshmohanty007-ui",
-    icon: <GitHubIcon className="w-4 h-4 text-[#314ee2]" />,
+    icon: <GitHubIcon className="h-5 w-5 text-blue" />,
+    glow: "rgba(48, 80, 232, 0.28)",
     isExternal: true,
   },
   {
     label: "Itch.io Hub",
     display: "seraphimstudio.itch.io",
     href: "https://seraphimstudio.itch.io/",
-    icon: <ItchIcon className="w-4 h-4 text-[#fa5c5c]" />,
+    icon: <ItchIcon className="h-5 w-5 text-violet" />,
+    glow: "rgba(153, 85, 240, 0.26)",
     isExternal: true,
   },
 ];
 
 export function Contact() {
   return (
-    <section id="contact" className="relative w-full border-b border-[#1e2230] py-16 sm:py-20">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6">
-        {/* Section Header */}
-        <div className="mb-8 flex items-center justify-between border-b border-[#1e2230] pb-3">
-          <div className="flex items-center gap-2">
-            <span className="font-pixel text-xs text-[#f55fff]">03 //</span>
-            <h2 className="font-pixel text-xs uppercase tracking-wider text-[#f4f4f5] sm:text-sm">
-              Contact &amp; External Links
-            </h2>
-          </div>
-          <span className="font-mono text-xs text-[#64748b]">CHANNELS</span>
+    <section
+      id="contact"
+      className="relative w-full overflow-x-clip py-16 sm:py-24"
+    >
+      {/* Subtle Contact Mist */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute left-1/2 top-1/2 h-[380px] w-[85%] max-w-4xl -translate-x-1/2 -translate-y-1/2 rounded-full blur-3xl"
+        style={{
+          background:
+            "radial-gradient(ellipse at center, rgba(48, 80, 232, 0.14) 0%, rgba(240, 96, 255, 0.08) 52%, transparent 76%)",
+        }}
+      />
+
+      <div className="relative z-10 mx-auto max-w-4xl px-4 text-center sm:px-6">
+        <h2 className="font-heading text-2xl font-semibold tracking-wide text-foreground sm:text-3xl">
+          Connect with Seraphim Studio
+        </h2>
+
+        <p className="mx-auto mt-4 max-w-2xl text-base leading-relaxed text-text-muted sm:text-lg">
+          Feedback on a game, jam collaborations, and technical questions are
+          always welcome. Follow active code repositories on GitHub and play
+          released browser games on itch.io.
+        </p>
+
+        <div className="mt-6">
+          <a
+            href="mailto:razeshmohanty007@gmail.com?subject=Game%20Feedback%20%E2%80%94%20Seraphim%20Studio"
+            className="inline-flex min-h-[44px] items-center gap-2 rounded-full bg-magenta/15 px-5 py-2.5 text-sm font-medium text-foreground transition-all hover:bg-magenta/28 hover:shadow-[0_0_24px_rgba(240,96,255,0.28)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-magenta"
+          >
+            <MailIcon className="h-4 w-4 text-magenta" />
+            <span>Send feedback on a game</span>
+          </a>
         </div>
 
-        <div className="grid grid-cols-1 gap-8 md:grid-cols-12">
-          {/* Introductory narrative */}
-          <div className="md:col-span-5">
-            <h3 className="font-pixel text-base font-bold text-[#f4f4f5] sm:text-lg leading-snug">
-              Connect with Seraphim Studio
-            </h3>
-            <p className="mt-3 text-sm leading-relaxed text-[#cbd5e1]">
-              Feedback on a game, jam collaborations, and technical questions are
-              always welcome. Follow active code repositories on GitHub and play
-              released browser games on itch.io.
-            </p>
-            <div className="mt-5">
-              <a
-                href="mailto:razeshmohanty007@gmail.com?subject=Game%20Feedback%20%E2%80%94%20Seraphim%20Studio"
-                className="inline-flex items-center gap-2 border border-[#f55fff]/70 bg-[#f55fff]/15 px-3.5 py-2 font-mono text-xs text-[#f4f4f5] transition-all hover:bg-[#f55fff]/30 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#f55fff]"
+        {/* Open Flowing Contact Channels */}
+        <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-3">
+          {contactLinks.map((item) => (
+            <a
+              key={item.label}
+              href={item.href}
+              target={item.isExternal ? "_blank" : undefined}
+              rel={item.isExternal ? "noopener noreferrer" : undefined}
+              className="group flex flex-col items-center gap-3 rounded-2xl px-4 py-5 transition-colors hover:bg-surface/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-magenta"
+            >
+              <div
+                className="flex h-12 w-12 items-center justify-center rounded-full transition-transform duration-300 group-hover:scale-110"
+                style={{
+                  background: `radial-gradient(circle, ${item.glow} 0%, rgba(4, 6, 58, 0.4) 78%)`,
+                }}
               >
-                <MailIcon className="h-3.5 w-3.5 text-[#f55fff]" />
-                <span>Send feedback on a game</span>
-              </a>
-            </div>
-            <div className="mt-5 flex items-center gap-2 font-mono text-xs text-[#94a3b8]">
-              <span className="h-2 w-2 rounded-none bg-[#314ee2]" aria-hidden="true" />
-              <span>RESPONSIVE TO DIRECT INQUIRIES</span>
-            </div>
-          </div>
+                {item.icon}
+              </div>
 
-          {/* Links list */}
-          <div className="space-y-3 md:col-span-7">
-            {contactLinks.map((item) => (
-              <a
-                key={item.label}
-                href={item.href}
-                target={item.isExternal ? "_blank" : undefined}
-                rel={item.isExternal ? "noopener noreferrer" : undefined}
-                className="group flex items-center justify-between rounded border border-[#1e2230] bg-[#10121a]/85 backdrop-blur-md p-4 transition-all hover:border-[#f55fff]/60 hover:bg-[#131622] hover:shadow-[0_0_15px_rgba(245,95,255,0.15)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#f55fff]"
-              >
-                <div className="flex items-center gap-3.5">
-                  <div className="flex h-9 w-9 items-center justify-center rounded border border-[#1e2230] bg-[#0c0e17] group-hover:border-[#f55fff]/50 transition-colors">
-                    {item.icon}
-                  </div>
-                  <div>
-                    <div className="font-mono text-xs text-[#64748b] group-hover:text-[#94a3b8]">
-                      {item.label}
-                    </div>
-                    <div className="text-sm font-medium text-[#f4f4f5] group-hover:text-[#f55fff] transition-colors">
-                      {item.display}
-                    </div>
-                  </div>
+              <div className="min-w-0">
+                <div className="text-xs tracking-wider uppercase text-text-subtle group-hover:text-text-muted">
+                  {item.label}
                 </div>
-
-                <div className="text-[#64748b] transition-transform group-hover:translate-x-0.5 group-hover:text-[#f55fff]">
-                  <ExternalArrow className="w-4 h-4" />
+                <div className="mt-1 inline-flex items-center gap-1.5 break-all text-sm font-medium text-foreground transition-colors group-hover:text-magenta">
+                  <span>{item.display}</span>
+                  <ExternalArrow className="h-3.5 w-3.5 shrink-0 opacity-65 transition-transform group-hover:translate-x-0.5 group-hover:opacity-100" />
                 </div>
-              </a>
-            ))}
-          </div>
+              </div>
+            </a>
+          ))}
         </div>
       </div>
     </section>

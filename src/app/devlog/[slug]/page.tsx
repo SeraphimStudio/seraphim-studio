@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { Background } from "@/components/Background";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import {
@@ -50,9 +49,7 @@ export default async function DevlogPostPage({
   }
 
   return (
-    <div id="top" className="relative flex min-h-screen flex-col text-[#f4f4f5]">
-      <Background />
-
+    <div id="top" className="relative flex min-h-screen flex-col bg-background text-foreground">
       <div className="relative z-10 flex flex-1 flex-col">
         <Header />
 
@@ -60,22 +57,22 @@ export default async function DevlogPostPage({
           <article className="mx-auto max-w-3xl px-4 sm:px-6">
             <Link
               href="/devlog"
-              className="inline-flex items-center gap-1.5 font-mono text-xs text-[#94a3b8] transition-colors hover:text-[#f55fff]"
+              className="inline-flex items-center gap-1.5 text-sm text-text-muted transition-colors hover:text-magenta"
             >
               <span aria-hidden="true">←</span>
               <span>Back to Devlog</span>
             </Link>
 
-            <header className="mt-6 border-b border-[#1e2230] pb-6">
+            <header className="mt-6 border-b border-border pb-6">
               {post.date && (
                 <time
                   dateTime={post.date}
-                  className="font-mono text-xs text-[#f55fff]"
+                  className="text-xs text-magenta"
                 >
                   {post.date}
                 </time>
               )}
-              <h1 className="mt-2 font-pixel text-xl font-bold leading-snug text-[#f4f4f5] sm:text-2xl">
+              <h1 className="mt-2 font-heading text-2xl font-bold leading-snug text-foreground sm:text-3xl">
                 {post.title}
               </h1>
               {post.tags.length > 0 && (
@@ -83,7 +80,7 @@ export default async function DevlogPostPage({
                   {post.tags.map((tag) => (
                     <li
                       key={tag}
-                      className="border border-[#1e2230] bg-[#0c0e17] px-2 py-0.5 font-mono text-[11px] text-[#94a3b8]"
+                      className="border border-border bg-surface px-2 py-0.5 text-xs text-text-muted"
                     >
                       {tag}
                     </li>

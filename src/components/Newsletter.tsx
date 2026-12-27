@@ -2,7 +2,7 @@
 
 import React, { useState } from "react";
 import { STUDIO_ITCH_URL } from "@/data/games";
-import { ExternalArrow, ItchIcon } from "./PixelArt";
+import { ExternalArrow, ItchIcon } from "./Icons";
 
 type FormStatus = "idle" | "loading" | "success" | "error";
 
@@ -84,23 +84,23 @@ export function Newsletter() {
     <section
       id="follow"
       aria-labelledby="newsletter-heading"
-      className="relative w-full border-b border-[#1e2230] py-12 sm:py-16"
+      className="relative w-full border-b border-border py-12 sm:py-16"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6">
-        <div className="rounded border border-[#1e2230] bg-[#10121a]/90 p-6 backdrop-blur-md sm:p-8">
+        <div className="rounded border border-border bg-surface p-6 backdrop-blur-md sm:p-8">
           <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-center">
             {/* Form Column */}
             <div className="lg:col-span-7">
-              <div className="mb-2 font-mono text-[11px] tracking-wider text-[#f55fff]">
+              <div className="mb-2 text-xs tracking-wider text-magenta">
                 RELEASE ALERTS
               </div>
               <h2
                 id="newsletter-heading"
-                className="font-pixel text-base font-bold text-[#f4f4f5] sm:text-lg"
+                className="font-heading text-lg font-bold text-foreground sm:text-xl"
               >
                 Get notified when the next game drops.
               </h2>
-              <p className="mt-2 max-w-xl text-sm leading-relaxed text-[#cbd5e1]">
+              <p className="mt-2 max-w-xl text-base leading-relaxed text-text-muted">
                 Occasional notes when a new browser game or major update is
                 playable. No noise.
               </p>
@@ -113,7 +113,7 @@ export function Newsletter() {
                 <div className="flex-1">
                   <label
                     htmlFor="newsletter-email"
-                    className="mb-1.5 block font-mono text-xs text-[#cbd5e1]"
+                    className="mb-1.5 block text-sm text-text-muted"
                   >
                     Email address
                   </label>
@@ -134,7 +134,7 @@ export function Newsletter() {
                     placeholder="you@example.com"
                     aria-describedby={message ? "newsletter-feedback" : undefined}
                     aria-invalid={status === "error" ? true : undefined}
-                    className="w-full border border-[#1e2230] bg-[#090a0f] px-3.5 py-2.5 font-mono text-sm text-[#f4f4f5] placeholder:text-[#64748b] focus:border-[#f55fff] focus:outline-none focus:ring-2 focus:ring-[#f55fff]/40"
+                    className="w-full rounded border border-border bg-background px-3.5 py-2.5 text-sm text-foreground placeholder:text-text-subtle focus:border-magenta focus:outline-none focus:ring-2 focus:ring-magenta/40"
                   />
                 </div>
 
@@ -158,7 +158,7 @@ export function Newsletter() {
                   type="submit"
                   disabled={status === "loading"}
                   aria-busy={status === "loading"}
-                  className="inline-flex shrink-0 items-center justify-center border border-[#f55fff] bg-[#f55fff]/15 px-5 py-2.5 font-pixel text-xs text-[#f4f4f5] transition-all hover:bg-[#f55fff]/30 disabled:cursor-not-allowed disabled:opacity-60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#f55fff]"
+                  className="inline-flex shrink-0 items-center justify-center rounded border border-magenta bg-magenta/15 px-5 py-2.5 text-sm font-semibold text-foreground transition-all hover:bg-magenta/30 disabled:cursor-not-allowed disabled:opacity-60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-magenta"
                 >
                   {status === "loading" ? "Sending..." : "Notify Me"}
                 </button>
@@ -169,8 +169,8 @@ export function Newsletter() {
                   id="newsletter-feedback"
                   role={status === "error" ? "alert" : "status"}
                   aria-live="polite"
-                  className={`mt-3 font-mono text-xs ${
-                    status === "success" ? "text-[#6ee7b7]" : "text-[#fda4af]"
+                  className={`mt-3 text-sm ${
+                    status === "success" ? "text-foreground" : "text-magenta"
                   }`}
                 >
                   {message}
@@ -179,11 +179,11 @@ export function Newsletter() {
             </div>
 
             {/* Prominent Follow on itch.io Column */}
-            <div className="border-t border-[#1e2230] pt-6 lg:col-span-5 lg:border-t-0 lg:border-l lg:pt-0 lg:pl-8">
-              <div className="font-mono text-[11px] tracking-wider text-[#94a3b8]">
+            <div className="border-t border-border pt-6 lg:col-span-5 lg:border-t-0 lg:border-l lg:pt-0 lg:pl-8">
+              <div className="text-xs tracking-wider text-text-muted">
                 DIRECT STUDIO FEED
               </div>
-              <p className="mt-2 text-sm leading-relaxed text-[#cbd5e1]">
+              <p className="mt-2 text-base leading-relaxed text-text-muted">
                 Prefer following game jams and browser releases directly on
                 itch.io?
               </p>
@@ -191,10 +191,10 @@ export function Newsletter() {
                 href={STUDIO_ITCH_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="mt-4 inline-flex items-center gap-2.5 border border-[#314ee2] bg-[#314ee2]/20 px-4 py-2.5 font-pixel text-xs text-[#f4f4f5] transition-all hover:bg-[#314ee2]/35 hover:shadow-[0_0_15px_rgba(49,78,226,0.3)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#f55fff]"
+                className="mt-4 inline-flex items-center gap-2.5 rounded border border-blue bg-blue/20 px-4 py-2.5 text-sm font-semibold text-foreground transition-all hover:bg-blue/35 hover:shadow-[0_0_15px_rgba(48,80,232,0.3)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-magenta"
                 aria-label="Follow Seraphim Studio on itch.io (opens in new tab)"
               >
-                <ItchIcon className="h-4 w-4 text-[#fa5c5c]" />
+                <ItchIcon className="h-4 w-4 text-violet" />
                 <span>Follow on itch.io</span>
                 <ExternalArrow className="h-3.5 w-3.5" />
               </a>
