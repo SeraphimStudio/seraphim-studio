@@ -34,7 +34,7 @@ Game development stands as the primary focus, complemented by deliberate web dev
 - **Official Online Home:** [seraphimstudio.in](https://seraphimstudio.in/)
 - **GitHub Profile:** [github.com/rajeshmohanty007-ui](https://github.com/rajeshmohanty007-ui)
 - **Itch.io Hub:** [seraphimstudio.itch.io](https://seraphimstudio.itch.io/)
-- **Direct Contact:** [razeshmohanty007@gmail.com](mailto:razeshmohanty007@gmail.com)
+- **Direct Contact:** [contact@seraphimstudio.in](mailto:contact@seraphimstudio.in)
 
 ---
 

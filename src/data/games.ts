@@ -31,7 +31,7 @@ export interface ReleasedGame {
 export const STUDIO_TAGLINE = "Every world tells a story.";
 export const STUDIO_ITCH_URL = "https://seraphimstudio.itch.io";
 export const STUDIO_GITHUB_URL = "https://github.com/rajeshmohanty007-ui";
-export const STUDIO_EMAIL = "razeshmohanty007@gmail.com";
+export const STUDIO_EMAIL = "contact@seraphimstudio.in";
 
 export const LATEST_RELEASE = {
   title: "OrbBinder",

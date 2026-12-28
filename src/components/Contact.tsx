@@ -1,4 +1,5 @@
 import React from "react";
+import { STUDIO_EMAIL } from "@/data/games";
 import { GitHubIcon, ItchIcon, MailIcon, ExternalArrow } from "./Icons";
 
 interface ContactLink {
@@ -13,8 +14,8 @@ interface ContactLink {
 const contactLinks: ContactLink[] = [
   {
     label: "Direct Email",
-    display: "razeshmohanty007@gmail.com",
-    href: "mailto:razeshmohanty007@gmail.com",
+    display: STUDIO_EMAIL,
+    href: `mailto:${STUDIO_EMAIL}`,
     icon: <MailIcon className="h-5 w-5 text-magenta" />,
     glow: "rgba(240, 96, 255, 0.25)",
     isExternal: false,
@@ -66,7 +67,7 @@ export function Contact() {
 
         <div className="mt-6">
           <a
-            href="mailto:razeshmohanty007@gmail.com?subject=Game%20Feedback%20%E2%80%94%20Seraphim%20Studio"
+            href={`mailto:${STUDIO_EMAIL}?subject=Game%20Feedback%20%E2%80%94%20Seraphim%20Studio`}
             className="inline-flex min-h-[44px] items-center gap-2 rounded-full bg-magenta/15 px-5 py-2.5 text-sm font-medium text-foreground transition-all hover:bg-magenta/28 hover:shadow-[0_0_24px_rgba(240,96,255,0.28)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-magenta"
           >
             <MailIcon className="h-4 w-4 text-magenta" />
